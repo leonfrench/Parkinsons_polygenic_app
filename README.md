@@ -1,9 +1,9 @@
 # Parkinson’s disease DE Explorer
 
-The app expects two local Parquet files under `data/`. Use the publisher's copies to obtain the source tables.
+The app reads the two differential expression Parquet files included under `data/`.
 
-- `Clarence_et_al_SupplData.parquet` is the Parquet conversion of `SupplData.csv`. [Clarence Supplementary Data 1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-026-02834-1/MediaObjects/41588_2026_2834_MOESM3_ESM.zip)
-- `Catching_et_al_Table_S2.parquet` is the Parquet conversion of the first worksheet in Catching's Table S2. [Catching Table S2](https://www.biorxiv.org/content/10.64898/2026.12.08.772279v1.supplementary-material#DC5)
+- `Clarence_et_al_SupplData.parquet` is the Parquet conversion of `SupplData.csv`. The paper identifies the work as a U.S. Government work and notes that foreign copyright protection may apply. [Clarence Supplementary Data 1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41588-026-02834-1/MediaObjects/41588_2026_2834_MOESM3_ESM.zip)
+- `Catching_et_al_Table_S2.parquet` contains the DE hits from the first worksheet in Catching's Table S2. `Catching_et_al_Table_S2_gene_list.parquet` preserves its second worksheet. The bioRxiv preprint carries a CC0 dedication. [Catching Table S2](https://www.biorxiv.org/content/10.64898/2026.12.08.772279v1.supplementary-material#DC5)
 
 Launch from this directory with Python 3.10 or later.
 

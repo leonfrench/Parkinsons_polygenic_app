@@ -1,4 +1,7 @@
 /papers/
-/data/
+/data/*
+!/data/Clarence_et_al_SupplData.parquet
+!/data/Catching_et_al_Table_S2.parquet
+!/data/Catching_et_al_Table_S2_gene_list.parquet
 .DS_Store
 __pycache__/
